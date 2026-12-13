@@ -1,0 +1,8 @@
+{
+  "name": "Sense PRO",
+  "description": "Aplicativo de segurança e saúde no trabalho para gestão de empresas, colaboradores e registro detalhado de ocorrências/acidentes com exportação de relatórios PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

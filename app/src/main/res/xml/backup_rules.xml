@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="sst_auth_prefs.xml" />
+    <exclude domain="database" path="priorize_sst_database" />
+    <exclude domain="database" path="priorize_sst_database-shm" />
+    <exclude domain="database" path="priorize_sst_database-wal" />
+</full-backup-content>
